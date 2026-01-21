@@ -1,0 +1,128 @@
+
+.a{
+    border: 2px solid black;
+   height: 20px;
+    width: 70px;
+    background-color:gray;
+    text-align: center;
+}
+.row1{
+     display: flex;
+    flex-direction:row ;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    margin-top: 25px;
+}
+.f{
+    border: 2px solid black;
+   height: 200px;
+    width: 700px;
+    background-color:gray;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+.row2{
+     display: flex;
+    flex-direction:row ;
+    justify-content: space-around;
+    margin-bottom: 20px;
+   }
+.g{
+    border: 2px solid black;
+   height: 200px;
+    width: 200px;
+    background-color:gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+.h{
+    border: 2px solid black;
+   height: 200px;
+    width: 200px;
+    background-color:gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+.i{
+    border: 2px solid black;
+   height: 200px;
+    width: 200px;
+    background-color:gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+.row3{
+     display: flex;
+    flex-direction:row ;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+.j{
+    border: 2px solid black;
+   height: 230px;
+    width: 400px;
+    background-color:gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+.rowin1{
+     display: flex;
+    flex-direction:row ;
+    justify-content: center;
+}
+.k{
+    border: 2px solid black;
+   height:30px;
+    width: 220px;
+    background-color:gray;
+    text-align: center; 
+    font-size: large;
+    border-radius: 8px;
+} 
+.l{
+   height: 150px;
+   width: 280px;
+}
+.rowin2{
+     display: flex;
+    flex-direction:column;
+    justify-content: space-around;
+    
+    
+} 
+.row4{
+     display: flex;
+    flex-direction:row ;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+.m{
+    border: 2px solid black;
+   height: 100px;
+    width: 700px;
+    background-color:gray;
+    text-align: center;
+}
+.row5{
+     display: flex;
+    flex-direction:row ;
+    justify-content: space-evenly;
+}
+.main{border: 4px solid black;
+   height: 900px;
+    width: 750px;
+    background-color:whitesmoke;
+
+}
+.main1{
+    display: flex;
+    justify-content: space-around;
+  
+    background-color:white;
+} 
+

@@ -1,0 +1,167 @@
+.a{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.b{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.c{
+    border: 2px solid black;
+   height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.d{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.row1{
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-around;
+}
+.e{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.f{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.g{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.row2{
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-evenly;
+
+}
+.h{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.i{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.row3{
+    display: flex;
+    flex-direction:row ;
+    justify-content: center;
+     gap: 200px;
+}
+.j{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.k{
+    border: 2px solid black;
+    height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.l{
+    border: 2px solid black;
+     height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.row4{
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-around;
+}
+.m{
+    border: 2px solid black;
+   height:70px;
+    width: 70px;
+    background-color:indianred;
+}
+.n{
+    border: 2px solid black;
+   height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.row5{
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-evenly;
+}
+
+.o{
+    border: 2px solid black;
+     height: 70px;
+    width: 70px;
+    background-color:indianred;
+}
+.row6{
+    display: flex;
+    flex-direction:row ;
+    justify-content: center;
+}
+.main{
+    border:2px solid black ;
+    width:1000px;
+    height: 555px;
+    display:flex ;
+    flex-direction:column ;
+    justify-content:space-around ;
+    background-color:burlywood;
+
+}
+.main1{
+    display: flex;
+    justify-content: center;
+    height: 600px;
+    align-items: center;
+    background-color: rosybrown;
+}
+.body{
+    margin: 0;
+    padding: 0;
+}
+  /* .e{ 
+    margin-left: 120px;
+}
+.g{
+    margin-right: 120px;
+}
+.h{
+    margin-left: 335px;
+}
+.i{
+    margin-right: 335px;
+}
+.m{
+    margin-left: 300px;
+}
+.n{
+    margin-right: 300px;
+}  */
+
+
+
+
+
